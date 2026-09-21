@@ -289,6 +289,29 @@
       transition: color 0.2s, border-color 0.2s;
     }
     .app-store-link:hover { color: var(--ink); border-color: var(--ink); }
+    /* Single per-collection CTA below each cover grid */
+    .collection-cta {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 28px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent-ink);
+      background: var(--accent);
+      text-decoration: none;
+      padding: 13px 24px;
+      border-radius: 9px;
+      transition: opacity 0.2s ease;
+    }
+    .collection-cta:hover { opacity: 0.9; }
+    @media (max-width: 600px) {
+      .collection-cta { width: 100%; justify-content: center; }
+    }
 
     @media (max-width: 1100px) {
       .book-grid { grid-template-columns: repeat(5, 1fr); }
@@ -468,7 +491,7 @@
   <section class="app-sections">
 
       <div class="cat-block">
-        <div class="cat-head"><span class="cat-name">Book Covers</span><span class="cat-meta">The Lantern Library &mdash; illustrated classics</span></div>
+        <div class="cat-head"><span class="cat-name">Book Covers</span><span class="cat-meta">The Lightbound Library &mdash; illustrated classics</span></div>
         <div class="book-grid">
         <figure class="book-card">
           <button class="thumb book-cover" type="button" data-full="../images/books/covers/alice.jpg" data-caption="Alice's Adventures in Wonderland">
@@ -476,7 +499,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Alice's Adventures in Wonderland</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H3PJ15ZK" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -485,7 +507,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Peter and Wendy</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H3HMDH41" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -494,7 +515,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">The Complete Oz, Volume I</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H4CLC4V7" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -503,7 +523,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Rebecca of Sunnybrook Farm</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H4CWC9PD" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -512,7 +531,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Summer</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H4CWW3VV" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -521,7 +539,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Carmilla</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H4D2B52R" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -530,10 +547,10 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">An Illustrated Treasury of Fairy Tales</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H3ZSQHVX" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         </div>
+        <a class="collection-cta" href="https://solocosmo.org/collections/books" target="_blank" rel="noopener">View the collection &rarr;</a>
       </div>
 
       <div class="cat-block">
@@ -545,7 +562,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">A Year of Roses: The Little Way</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H291R5YN" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -554,7 +570,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Suscipe: An Ignatian Prayer Book</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H23BNK2F" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -563,7 +578,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">The Prayers of Saint Bridget</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H2425J5R" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -572,7 +586,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">The Interior Castle: Las Moradas</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H2PFHX4R" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -581,7 +594,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Via Virtutum: A 52-Week Walk Through the Virtues</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H35SQRC6" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -590,7 +602,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Spes Unica: Stations of the Cross</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H46RLLGH" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -599,7 +610,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Philothea: A Salesian Retreat</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0H46BP3MP" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -608,7 +618,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">The 8 Plate: Memorize the 10 Commandments</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0GG9X2YLT" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -617,7 +626,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Sanctified Souls, Volume 1</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0FKHQR6TR" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -626,7 +634,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">Sanctified Souls, Volume 2</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0FKXK8D39" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
 
@@ -636,7 +643,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">A is for Agnes</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0FP9XPK3S" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -645,7 +651,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">B is for Bethlehem</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0FZMS9MC6" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -654,7 +659,6 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">D is for Dove</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0GS8KYWWX" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
         <figure class="book-card">
@@ -663,11 +667,11 @@
           </button>
           <figcaption class="book-meta">
             <span class="book-title">M is for Mary</span>
-            <a class="app-store-link" href="https://www.amazon.com/dp/B0GPP1CJLQ" target="_blank" rel="noopener">View on Amazon &rarr;</a>
           </figcaption>
         </figure>
 
         </div>
+        <a class="collection-cta" href="https://sanctifiedsouls.com" target="_blank" rel="noopener">View the collection &rarr;</a>
       </div>
 
             <div class="cat-block">
